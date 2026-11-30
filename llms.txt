@@ -1,0 +1,19 @@
+# tenant-scoped-key-workflow
+
+> A typed TypeScript workflow for tenant key ownership and developer-tool user offboarding.
+
+## What this repository proves
+
+User outcome: A concrete typed workflow that keeps a tenant key and its owning user in one lifecycle.
+Use case: tenant key lifecycle
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.keys.create`
+
+Infrai capabilities used: account.keys.create, account.keys.revoke, auth.user.create
+Runnable entry points: see README.md
+Verification sources: `src/tenant_key_workflow.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
